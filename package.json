@@ -1,0 +1,13 @@
+
+{
+  "name": "nexa-down",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXA DOWN - All in One Video Downloader",
+  "scripts": {
+    "start": "node api/download.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
